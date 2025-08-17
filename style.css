@@ -1,0 +1,371 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: rgba(7, 7, 7, 0.685);
+
+}
+nav{
+    width: 100%;
+    height: 8.5vh;
+    /* background-color: pink; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-left: 90px;
+    padding-right: 30px;
+    font-weight: 800;
+    font-size: 12px;
+    cursor: pointer;
+    box-shadow: 0px 1px 5px gainsboro;
+    
+    
+    
+
+
+}
+.nav-links{
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+.nav-links ul{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.nav-search,input{
+    width: 30vw;
+    height: 40px;
+    padding: 20px;
+    border: none;
+    background-color: rgba(96, 99, 99, 0.082);
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+
+    outline: none;
+    
+    font-weight: 500;
+}
+
+::placeholder{
+    color: rgba(0, 0, 0, 0.534);
+ 
+
+}
+.search-icons{
+    /* background-color: aqua; */
+   
+    margin-left: 20vh;
+    border-radius: 5px;
+    /* background-color: rgba(139, 139, 139, 0.123); */
+    display: flex;
+    align-items: center;
+    padding-left: 8px;
+}
+box-icon{
+    background-color: rgba(96, 99, 99, 0.082);
+    
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    padding-left: 15px;
+    height: 40px;
+    width: 40px
+    
+}
+
+/* rights side icons css  */
+.profile-icon{
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            padding-left: 2vw;
+}
+profile-icon,a i{
+    font-size: 0.9vw;
+}
+span{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  
+    font-family: Arial, Helvetica, sans-serif;
+    gap: 6px;
+    font-weight: 600;
+}
+/* slidebar image css  */
+.slide-image{
+    padding-top: 4vh;
+}
+.heading{
+    padding-top: 5vw;
+}
+.heading h1 {
+    color: rgba(24, 23, 23, 0.795);
+    word-spacing: 0.5rem;
+    padding-left: 0.3vw;
+    font-size: 1.8rem;
+}
+ /* card container css  */
+.card-container{
+    width: 100vw;
+    height: 30vh;
+   
+    display: flex;
+    justify-content: center;
+    margin-top: 5vw;
+ 
+ }
+ /* card row css  */
+ .row{
+    margin-top: 5vw;
+
+ }
+
+ /* cart css  */
+.cart1 h3{
+    margin-top: 2vh;
+    text-align: center;
+    
+}
+.cart1 h2{
+    margin-top: 1vh;
+    text-align: center;
+}
+
+
+/* cart image css  */
+.img-cl{
+    width: 16.6vw;
+    height: 30vh;
+    
+    
+  }
+
+  /* heading 2 css  */
+  .heading2{
+    margin-top: 10vw;
+  }
+  .heading2 h1 {
+    color: rgba(24, 23, 23, 0.795);
+    word-spacing: 0.5rem;
+    padding-left: 0.3vw;
+    font-size: 1.8rem;
+}
+  
+
+  /* heading 3 css  */
+  .heading3{
+    margin-top: 10vw;
+  }
+  .heading3 h1 {
+    color: rgba(24, 23, 23, 0.795);
+    word-spacing: 0.5rem;
+    padding-left: 0.3vw;
+    font-size: 1.8rem;
+}
+
+.heading4{
+    margin-top: 10vw;
+  }
+  .heading4 h1 {
+    color: rgba(24, 23, 23, 0.795);
+    word-spacing: 0.5rem;
+    padding-left: 0.3vw;
+    font-size: 1.8rem;
+}
+
+.row5{
+    margin-bottom: 10vw;
+    
+}
+
+
+
+
+/* fotter css   */
+.myntra-footer{
+    width: 100vw;
+    height: 80vh;
+    background: #f0f0f059;
+    overflow-wrap: break-word;
+}
+.fotter-myntra{
+    width: 85vw;
+    height: 50vh;
+    /* background: #af6565; */
+    display: flex;
+    justify-content: center;
+    padding-top: 3vw;
+    gap: 3vw;
+}
+.footer-h5{
+    margin-bottom: 1.2vw;
+    color: rgb(29, 27, 27);
+    font-weight: 600;
+}
+.footer-touch{
+    margin-top: 2.2vw;
+
+}
+.exper-aap-on-mpbile{
+    display: flex;
+    gap: 1.5vw;
+}
+.usefull-link{
+    margin-bottom: 1vw;
+    margin-top: 1vw;
+}
+.links-p{
+    margin-top: 0.8vw;
+    color: rgb(91, 97, 97);
+    font-size: 1.1rem;
+    cursor: pointer;
+
+}
+.footer-lnks i{
+    font-size: 1.5vw;
+}
+
+.footer-lnks{
+    display: flex;
+    flex-direction: row;
+
+ gap: 1vw;
+}
+.logo1{
+    display: flex;
+    justify-content: left;
+    gap: .5vw;
+}
+.orignal-return-logo{
+    display: flex;
+    flex-direction: column;
+    gap: 3vw;
+    padding-left: 5vw;
+}
+.orignal-p h2{
+    font-weight: 500;
+    font-size: 1vw;
+
+}
+.orignal-p p{
+    font-size: 0.9vw;
+}
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 1600px){
+    body{
+        max-width: 100vw;
+    }
+    nav{
+        width: 100vw;
+        height: 10.5vh;
+        /* background-color: pink; */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-left: 3em;
+        padding-right:3em;
+        font-weight: 800;
+        font-size: 1.5vmin;
+        cursor: pointer;
+        box-shadow: 0px 1px 5px gainsboro;
+        
+        
+        
+        
+    
+    
+    }
+    .nav-links{
+        display: flex;
+        align-items: center;
+    }
+    .nav-links ul{
+        display: flex;
+        gap: 2vw;
+        align-items: center;
+        justify-items: center;
+        flex-direction: row;
+
+        }
+    .nav-search,input{
+        width: 20vw;
+        height: 3em;
+        padding-left: 2em;
+        border: none;
+        background-color: rgba(96, 99, 99, 0.082);
+        border-top-right-radius: 5px;
+        border-bottom-right-radius: 5px;
+    
+        outline: none;
+        
+        font-weight: 500;
+        
+    }
+    
+    ::placeholder{
+        color: rgba(0, 0, 0, 0.534);
+     
+    
+    }
+    .search-icons{
+        /* background-color: aqua; */
+       
+        margin-left: 7vw;
+        border-radius: 3px;
+        /* background-color: rgba(139, 139, 139, 0.123); */
+        display: flex;
+        align-items: center;
+        padding-left: 1em;
+    }
+    box-icon{
+        background-color: rgba(96, 99, 99, 0.082);
+        
+        border-top-left-radius: 5px;
+        border-bottom-left-radius: 5px;
+        padding-left: 15px;
+        height: 40px;
+        width: 40px
+        
+    }
+    
+    /* rights side icons css  */
+    .profile-icon{
+                display: flex;
+                gap: 30px;
+                align-items: center;
+                padding-left: 2vw;
+    }
+    profile-icon,a i{
+        font-size: 0.9vw;
+    }
+    span{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      
+        font-family: Arial, Helvetica, sans-serif;
+        gap: 6px;
+        font-weight: 600;
+    }
+}
